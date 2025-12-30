@@ -1,4 +1,10 @@
-## Hi there 👋
+## Hi, I’m Geraldine 👋
+
+My background is software development (real-time, embedded, in the VoIP field and specifically the audio processing code running in the DSP library).
+I've started experimenting with n8n automations.
+I also help small businesses improve their online visibility through SEO and clear website copy.
+
+🔗 happypedals.ca
 
 <!--
 **happy-pedals/happy-pedals** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
